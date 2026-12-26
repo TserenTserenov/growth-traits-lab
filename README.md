@@ -4,7 +4,7 @@
 
 [How we work](methodology/discipline.md) · [Join the cohort](cohort/protocol.md) · [Privacy](cohort/publication-gate.md) · [Ask a question](https://github.com/TserenTserenov/growth-traits-lab/issues)
 
-> **Status:** early. One method, one open pre-registration, no results yet.
+> **Status:** early. The method and a pre-registration template are published; no results yet.
 
 growth-traits-lab studies which characteristics of a person actually drive development, and
 what makes them grow. Some are general — clarity of thinking, initiative, regularity, focus —
