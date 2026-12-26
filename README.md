@@ -1,4 +1,10 @@
+![Growth Traits Lab — what drives human development, and what grows it](docs/assets/banner.svg)
+
 # growth-traits-lab
+
+[How we work](methodology/discipline.md) · [Join the cohort](cohort/protocol.md) · [Privacy](cohort/publication-gate.md) · [Ask a question](https://github.com/TserenTserenov/growth-traits-lab/issues)
+
+> **Status:** early. One method, one open pre-registration, no results yet.
 
 growth-traits-lab studies which characteristics of a person actually drive development, and
 what makes them grow. Some are general — clarity of thinking, initiative, regularity, focus —
@@ -7,9 +13,8 @@ moves someone forward in cooking isn't what moves someone forward in game theory
 general set doesn't cover that by itself. Both get the same treatment: naming candidate
 characteristics, working out how to observe them, and testing which methods genuinely shift
 them. The lab runs independently of the team building the development program itself, so its
-findings can't be read as marketing for that program. Right now it's early: one method, one
-open pre-registration, and no results yet — just an invitation to join a small research cohort
-and help find out.
+findings can't be read as marketing for that program. Right now it's an invitation to join a
+small research cohort and help find out.
 
 This is a research lab, not an audit or a product review — it isn't testing anyone's platform
 or grading anyone's tool. It's asking a research question about human development and being

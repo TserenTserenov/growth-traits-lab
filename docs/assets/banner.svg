@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
+  <title id="title">Growth Traits Lab</title>
+  <desc id="description">What drives human development, and what grows it</desc>
+  <rect width="1200" height="300" rx="18" fill="#26343b"/>
+  <rect x="72" y="62" width="72" height="6" rx="3" fill="#d8a26a"/>
+  <text x="72" y="137" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="54" font-weight="650" letter-spacing="-1">Growth Traits Lab</text>
+  <text x="72" y="190" fill="#e8edef" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="26">What drives human development, and what grows it</text>
+  <text x="72" y="239" fill="#d8a26a" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="600" letter-spacing="2">OPEN RESEARCH  ·  PRE-REGISTRATION  ·  COHORT</text>
+  <line x1="900" y1="235" x2="1125" y2="235" stroke="#5c7079" stroke-width="3" stroke-linecap="round"/>
+  <line x1="900" y1="235" x2="900" y2="65" stroke="#5c7079" stroke-width="3" stroke-linecap="round"/>
+  <path d="M920 215 C985 208 1040 175 1100 78" fill="none" stroke="#d8a26a" stroke-width="4" stroke-linecap="round" stroke-dasharray="3 13"/>
+  <circle cx="920" cy="215" r="10" fill="#e8edef"/>
+  <circle cx="1100" cy="78" r="14" fill="#d8a26a"/>
+</svg>
