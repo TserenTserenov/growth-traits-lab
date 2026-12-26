@@ -40,8 +40,8 @@ holds up over real time.
 
 ## 3. Metrics — two tracks
 
-**Track A (confirmatory, closed):** the pre-registered hypotheses, unchanged, run independently
-per candidate — replicating the original rung-1 findings on a new subject.
+**Track A (confirmatory, closed):** hypotheses pre-registered before analysis, run independently
+per candidate — testing the lab's initial rung-1 hypotheses on a new subject.
 
 **Track B (exploratory, explicitly labeled):** anything craft-specific and new for this
 candidate. Exploratory findings never get folded into Track A's confirmed results, and never
