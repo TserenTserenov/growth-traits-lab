@@ -60,7 +60,7 @@ treating within-person noise as a between-person effect.
 
 ## What this protocol deliberately leaves open
 
-- Who specifically joins the cohort — a decision made by the pilot personally, outside the scope
+- Who specifically joins the cohort — a decision made by the lab lead personally, outside the scope
   of this protocol.
 - Registering genuinely new data sources for a new candidate's craft — a technical task handled
   case by case, not decided here.
